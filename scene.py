@@ -1,0 +1,6 @@
+def first_scene_building(width, height):
+    ...
+
+
+def second_scene_building(width, height):
+    ...
